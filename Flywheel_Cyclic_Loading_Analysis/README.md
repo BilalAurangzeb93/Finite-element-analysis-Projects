@@ -1,3 +1,22 @@
+# Elastoplastic Analysis of a Flywheel under Cyclic Rotational Loading
+
+## Problem Statement
+Flywheels operating at high rotational speeds experience centrifugal stresses that may exceed the material's yield strength, resulting in permanent deformation and residual stresses. Understanding how these stresses evolve during repeated loading and unloading is essential for assessing structural integrity.
+
+## Objective
+To investigate the elastoplastic response of a flywheel under two consecutive rotational loading cycles, focusing on stress redistribution, plastic strain accumulation and residual deformation.
+
+## Methodology
+A three-dimensional nonlinear finite element model was developed in ANSYS Mechanical using a 90° sector of the flywheel. Two consecutive loading and unloading cycles were simulated through six load steps.
+
+- **Software:** ANSYS Mechanical
+- **Analysis:** Nonlinear Static Structural
+- **Material behaviour:** Elastoplastic
+- **Maximum rotational speed:** 12,000 RPM
+- **Loading sequence:** 0 → 10,000 → 12,000 → 0 RPM (repeated twice)
+
+## Results and Discussion
+
 # Cyclic loading and residual stress in a flywheel
 
 What changes when a flywheel reaches the same speed for a second time? In this ANSYS analysis, the maximum von Mises stress at 10,000 rpm fell from **263.09 to 247.97 MPa** on reloading. At 12,000 rpm, both cycles reached **359.63 MPa**.
