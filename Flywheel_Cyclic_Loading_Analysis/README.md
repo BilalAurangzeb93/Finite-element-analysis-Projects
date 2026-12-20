@@ -46,9 +46,8 @@ The 5.75% decrease at 10,000 rpm is consistent with stress redistribution after 
 ![Equivalent plastic strain and total deformation at peak speed and after the first unloading](figures/strain-deformation.webp)
 
 Maximum total deformation fell from 0.12023 mm at the first peak to 0.000023874 mm after unloading. The maximum equivalent plastic strain reached 0.00016923 at the first peak and remained at that value at the subsequent step ends.
+## Conclusion
 
-```bash
-python summarize.py
-```
+The flywheel exhibited localized plastic deformation during the first loading cycle, resulting in residual stresses of approximately 21.31 MPa after unloading. During the second cycle, the maximum equivalent stress at 10,000 RPM decreased by 5.75%, while no further increase in maximum equivalent plastic strain was observed. These findings indicate stress redistribution and suggest an initial tendency towards elastic shakedown under repeated rotational loading.
 
 The script reads the exported results. Repeating the finite element solve requires the ANSYS model settings, including the material law, mesh and boundary conditions. The solver project is not included.
