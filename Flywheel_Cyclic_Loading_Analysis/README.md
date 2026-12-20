@@ -47,16 +47,6 @@ The 5.75% decrease at 10,000 rpm is consistent with stress redistribution after 
 
 Maximum total deformation fell from 0.12023 mm at the first peak to 0.000023874 mm after unloading. The maximum equivalent plastic strain reached 0.00016923 at the first peak and remained at that value at the subsequent step ends.
 
-These values are global maxima and may occur at different locations. Establishing local cyclic stabilisation would require tracking stress and strain at the same material points over additional cycles. The two cycles do not establish fatigue life.
-
-## Project files
-
-- [Full flywheel](cad/Flywheel_3D.step) and [90° sector](cad/Flywheel_90deg.step) in STEP format
-- [Six step-end results](data/step_ends.csv) with stresses in MPa, dimensionless strains and deformation in mm
-- [Python comparison script](summarize.py) using only the standard library
-
-Run the following command from this folder to check the percentage changes and residual stresses.
-
 ```bash
 python summarize.py
 ```
